@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ellipsis</title>
+
+    <style>
+        .box {
+            width: 300px;
+            height: 200px;
+            border: 1px solid #000;
+        }
+
+        section > h1{
+            width: 300px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            /* overflow: clip; */
+        }
+
+        #box-1 {
+            overflow: scroll;
+            overflow-x: hidden;
+        }
+
+        .box:nth-child(4){
+            overflow: auto;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1 title="Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, corrupti?">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, corrupti?</h1>
+        <div id="box-1" class="box">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Suscipit quam reiciendis totam ipsa facilis repellendus? Illo labore, repudiandae, fugiat id minus nulla architecto alias perspiciatis eveniet quas voluptatibus. In dolor sequi sapiente numquam tenetur, saepe assumenda voluptatibus voluptas odit nostrum nihil. Modi temporibus rerum ratione, tempora delectus voluptas fugiat harum et iure repellendus aspernatur, necessitatibus enim cumque, aperiam excepturi non. Quae sunt nobis maxime error. Corrupti molestiae provident quos laudantium mollitia nulla sunt at eaque magni nemo, praesentium nostrum vitae pariatur! Sapiente nihil magnam reprehenderit fugiat modi repudiandae, ea consectetur voluptatibus, sint nulla aliquid dolorem? Quisquam blanditiis sed atque eligendi!
+        </div>
+          <div class="box">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Suscipit quam reiciendis totam ipsa facilis repellendus? Illo labore, repudiandae, fugiat id minus nulla architecto alias perspiciatis eveniet quas voluptatibus. In dolor sequi sapiente numquam tenetur, saepe assumenda voluptatibus voluptas odit nostrum nihil. Modi temporibus rerum ratione, tempora delectus voluptas fugiat harum et iure repellendus aspernatur, necessitatibus enim cumque, aperiam excepturi non. Quae sunt nobis maxime error. Corrupti molestiae provident quos laudantium mollitia nulla sunt at eaque magni nemo, praesentium nostrum vitae pariatur! Sapiente nihil magnam reprehenderit fugiat modi repudiandae, ea consectetur voluptatibus, sint nulla aliquid dolorem? Quisquam blanditiis sed atque eligendi!
+        </div>
+        <div class="box">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque quae vero quisquam nihil hic impedit nostrum nisi molestiae delectus veritatis!
+        </div>
+    </section>
+</body>
+</html>

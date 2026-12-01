@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cricket</title>
+    <style>
+        section {
+            width: 80%;
+            height: 60vh;
+            border-bottom: 1px solid #000;
+            padding-left: 160px;
+        }
+
+        section img {
+            width: 160px;
+            height: 400px;
+        }
+
+        section div{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: red;
+            position: relative;
+            bottom : 90px;
+            left: 120px;
+        }
+
+        #bat {
+            transform: rotate(25deg);
+            transition: transform 0.1s ease-in;
+        }
+
+        #ball{
+            transition: transform 0.3s ease-out 0.1s; 
+        }
+
+        #field:hover #bat {
+            transform: rotate(-25deg);
+            transform-origin: top right;
+        }
+
+        #field:hover #ball {
+            transform: translateX(1000px) translateY(-300px);
+        }
+    </style>
+</head>
+
+<body>
+    <section id="field">
+        <img id="bat" src="./media/bat.png" alt="">
+        <div id="ball"></div>
+    </section>
+</body>
+
+</html>
